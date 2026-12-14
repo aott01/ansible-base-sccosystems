@@ -1,5 +1,7 @@
 #
 - name: Check for available PAN-OS software updates
+  collections:
+    - paloaltonetworks.panos
   paloaltonetworks.panos.panos_op:
     provider: '{{ provider }}'
     cmd: 'request system software check'
