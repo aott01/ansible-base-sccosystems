@@ -1,4 +1,8 @@
 #
+- name: Check for available PAN-OS software updates
+  paloaltonetworks.panos.panos_op:
+    provider: '{{ provider }}'
+    cmd: 'request system software check'
 - name: Download PAN-OS {{ sw_version }} (+ sync to HA peer) + install
   collections:
     - paloaltonetworks.panos
